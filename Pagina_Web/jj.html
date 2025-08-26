@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login Dinámico</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .icono-boton {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container mt-5 text-end">
+  <!-- Botón de Login -->
+  <button class="btn btn-primary" onclick="mostrarMenu()">Login</button>
+
+  <!-- Contenedor oculto del menú -->
+  <div id="menuDesplegable" class="d-grid gap-2 d-md-flex justify-content-md-end mt-3" style="display: none;">
+    <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+      <img src="Assets/Imgg/2e.PNG" alt="menú" class="icono-boton">
+    </button>
+    <ul class="dropdown-menu dropdown-menu-end">
+      <li><a class="dropdown-item" href="#">Nosotros</a></li>
+      <li><a class="dropdown-item" href="#">Catálogo</a></li>
+      <li><a class="dropdown-item" href="#">Contacto</a></li>
+      <li><a class="dropdown-item" href="#">Login</a></li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  function mostrarMenu() {
+    const menu = document.getElementById('menuDesplegable');
+    menu.style.display = 'block'; // Muestra el menú cuando se da clic en Login
+  }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

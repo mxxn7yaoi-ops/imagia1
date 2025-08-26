@@ -1,0 +1,33 @@
+body {
+  background-color: #f2f2f2;
+}
+
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0px 0px 10px rgb(0, 0, 0);
+}
+
+.login-title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+ 
+  .content-box {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  
+    /* Imagen de fondo */
+    background-image: url(''); /* (Pon aquí tu ruta) */
+    background-size: cover;      /* Que cubra todo el espacio */
+    background-position: center; /* Centrada */
+    background-repeat: no-repeat; /* Que no se repita */
+  }
+}

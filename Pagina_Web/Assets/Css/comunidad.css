@@ -1,0 +1,56 @@
+.mi-seccion {
+  background-size: cover;         /* Para que se adapte al tamaño */
+  background-position: center;    /* Centrada */
+  background-repeat: no-repeat;   /* Que no se repita */
+}
+
+
+.tag {
+  background-color: #e0e0e0;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tag:hover {
+  background-color: #cfcfcf;
+}
+
+.tag.all {
+  background-color: #6c757d;
+  color: white;
+}
+
+.extra-tags {
+  display: none;
+}
+
+.extra-tags.show {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.post-box {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Estilo para el contenedor principal */
+.content-box {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para la imagen dentro del contenedor */
+.content-box img {
+  border-radius: 10px;
+}

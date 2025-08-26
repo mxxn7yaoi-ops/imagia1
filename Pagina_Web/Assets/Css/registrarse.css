@@ -1,0 +1,21 @@
+body {
+    background-color: #ffffff;
+}
+
+.register-container {
+    color: #0a0a0a;
+    max-width: 450px;
+    margin: 70px auto;
+    padding: 30px;
+    background-color: rgb(247, 244, 244);
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgb(12, 12, 12);
+}
+
+.register-title {
+    color: #000000;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}

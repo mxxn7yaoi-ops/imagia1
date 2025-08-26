@@ -1,0 +1,45 @@
+body {
+    background-color: #fffefe;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+  }
+  .logo h1 {
+    font-size: 2.5rem;
+    margin: 0;
+  }
+  nav .nav-link {
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+  }
+  .hero-image {
+    background-image: url('https://cdn.pixabay.com/photo/2020/04/10/14/25/motorbike-5026076_1280.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .hero-text {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 10px;
+  }
+  .hero-text h2 {
+    font-size: 3rem;
+    font-weight: bold;
+  }
+
+.butini{
+  padding-inline-end: 150%;
+}
